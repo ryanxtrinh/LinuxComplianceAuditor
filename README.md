@@ -63,6 +63,19 @@ The report gets a **Before vs. After** section listing the score change, every c
 
 Tip: run this on a VM or test machine and take a snapshot first. A few fixes (disabling SSH password login, firewall rules) can lock you out if you do them in the wrong order.
 
+## Results on my own system
+
+I audited my own Ubuntu (WSL) system, remediated findings and re-audited:
+
+| Audit | Score | Failed controls |
+|---|---|---|
+| Baseline | 66% (Needs Improvement) | 17 |
+| After remediation | 83% (Satisfactory) | 8 |
+| Follow-up, Dec 2026 | 80% (Satisfactory) | 9 |
+
+The follow-up caught configuration drift: patching (SVC-07) failed again once new updates were released.
+👉 **[Read the full audit report](docs/audit-report.md)** (Condition / Criteria / Risk / Recommendation for every open finding).
+
 ## Options
 
 ```
